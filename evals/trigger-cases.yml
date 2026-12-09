@@ -1,0 +1,7 @@
+should:
+  - "I have a vague idea: buy oversold stocks. Turn it into a testable spec"
+  - "Before I code this backtest, write down the rules and rejection criterion"
+should_not:
+  - "Implement the full backtest for this idea now"  # -> honest-backtest
+  - "This paper claims momentum works — extract the exact rules"  # -> paper-to-rules
+  - "Explain what pairs trading is"  # -> strategy-explainer
